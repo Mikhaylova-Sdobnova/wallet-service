@@ -21,9 +21,9 @@ public class WalletController {
     public ResponseEntity<Void> process(@RequestBody WalletOperationRequest request) {
 
         walletService.process(
-                request.getWalletId(),
-                request.getOperationType(),
-                request.getAmount()
+                request.walletId(),
+                request.operationType(),
+                request.amount()
         );
 
         return ResponseEntity.ok().build();

@@ -1,4 +1,7 @@
 package com.example.wallet.walletservice.exception.response;
 
-public class ErrorResponse {
-}
+public record ErrorResponse(
+        String message,
+        int status,
+        String timestamp
+) {}
